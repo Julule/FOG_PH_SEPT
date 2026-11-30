@@ -9,6 +9,7 @@ using System.Xml.Linq;
 using System.Runtime.ExceptionServices;
 using UnityEngine.PlayerLoop;
 using JetBrains.Annotations;
+using Unity.VisualScripting;
 
 public class DialogueManager : MonoBehaviour
 {
@@ -23,10 +24,10 @@ public class DialogueManager : MonoBehaviour
     private int dialogueIndex = 0;
     [SerializeField] private PlayerStateMachine stateMachine;
     [SerializeField] private GameObject cluesPage;
-    private PlayerStateMachine.PlayerStates journal;
     private TalkableNPC currentNPC;
 
     public Button closeDialogueCanvas;
+    private Button currentTalkButton;
 
     private void Awake() // check wether Instance already exists at awake / or destroy.
     {
@@ -51,6 +52,10 @@ public class DialogueManager : MonoBehaviour
         }
         currentNPC = npc;
         currentDialogue = dialogueSO;
+        if (currentTalkButton == null)
+        {
+            currentTalkButton = currentNPC.GetComponentInChildren<Button>();
+        }
         activeDialogue = true;
         ShowDialogue();
     }
@@ -87,6 +92,8 @@ public class DialogueManager : MonoBehaviour
                 choiceButtons[i].gameObject.SetActive(true);
                 choiceButtons[i].onClick.RemoveAllListeners();
                 choiceButtons[i].onClick.AddListener(() => ChooseOption(thisOption.nextDialogue, optionClue));
+                
+                currentTalkButton.gameObject.SetActive(false);
             }
         }
         else // il n'y a pas d'options. 
@@ -103,9 +110,11 @@ public class DialogueManager : MonoBehaviour
         }
         else
         {
+            Debug.Log($"Before Start{currentTalkButton}");
             string clueForCard = optionClue;
             InitializeDialogue();
             StartDialogue(followUpDialogue, currentNPC);
+            Debug.Log($"After Start{currentTalkButton}");
             if (currentNPC.alreadyReadDialogue == false)
             {
                 choiceButtons[0].gameObject.SetActive(false);
@@ -113,8 +122,14 @@ public class DialogueManager : MonoBehaviour
                 choiceButtons[0].onClick.RemoveAllListeners();
                 closeDialogueCanvas.gameObject.SetActive(true);
                 closeDialogueCanvas.onClick.RemoveAllListeners();
-                closeDialogueCanvas.onClick.AddListener(() => EndDialogue(clueForCard));
+                closeDialogueCanvas.onClick.AddListener(() =>
+                {
+                    EndDialogue(clueForCard);
+                });
+
+                Debug.Log($"After EndDial{currentTalkButton}");
             }
+
         }
     }
 
@@ -125,6 +140,9 @@ public class DialogueManager : MonoBehaviour
 
     private void EndDialogue(string clueForCard)
     {
+        currentTalkButton.gameObject.SetActive(true);
+        
+        // currentTalkButton = null;
         Debug.Log($"endialogue : {clueForCard}");
         dialogueIndex = 0;
         activeDialogue = false;
@@ -134,6 +152,8 @@ public class DialogueManager : MonoBehaviour
             JournalManager.Instance.CreateCard(clueForCard);
             JournalManager.Instance.OpenJournal(cluesPage);
         }
+        
         currentNPC.alreadyReadDialogue = true;
+        currentTalkButton = null;
     }
 }
