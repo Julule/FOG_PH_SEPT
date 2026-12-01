@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70f99bdbd3c28b544b222382a6078de6, type: 3}
+  m_Name: Chap2Prune
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: fa46dc0c299928f409df11c3c498c33d, type: 2}
+    text: Mmh ?
+  options:
+  - optionType: 1
+    optionText: 'Avez-vous des bagages avec vous pour ce voyage ? '
+    nextDialogue: {fileID: 11400000, guid: eb2a995afd6f70d4ba0a0f9b461ee50f, type: 2}
+    clue: Il existe un traffic de contrebande sur cette ligne.
+  - optionType: 0
+    optionText: "C\u2019est pas rassurant, \xE0 ce rythme on est bon pour retourner
+      \xE0 la case d\xE9part. "
+    nextDialogue: {fileID: 11400000, guid: ccab224eb2a53a24db7a64a0eef02d3d, type: 2}
+    clue: "Prune essaye de stopper un mouvement de gr\xE8ve dans son entreprise."

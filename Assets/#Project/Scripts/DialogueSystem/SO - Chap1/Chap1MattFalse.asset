@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: bc97b4d31f91a8a4fad3810dda95572b, type: 2}
-    text: "Ces caisses-l\xE0 ? Ah ce sont mes outils. Et je n\u2019aime pas qu\u2019on
-      touche \xE0 MES outils."
+    text: "Ces caisses-l\xE0 ? Ah ce sont mes outils, je n\u2019aime pas qu\u2019on
+      touche \xE0 mes outils."
   options: []

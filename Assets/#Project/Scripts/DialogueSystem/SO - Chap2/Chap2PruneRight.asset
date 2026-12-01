@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70f99bdbd3c28b544b222382a6078de6, type: 3}
+  m_Name: Chap2PruneRight
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: fa46dc0c299928f409df11c3c498c33d, type: 2}
+    text: "Pardon ? Mais enfin c\u2019est pas possible, il doit bien y avoir un moyen
+      de r\xE9parer enfin. A quoi paye-t-on les gens ?"
+  - speaker: {fileID: 11400000, guid: 0ac9cd38d430efc46bc9e72f02bd7c8e, type: 2}
+    text: "Je crois qu\u2019il y a autre chose que de l\u2019imcomp\xE9tence... Vous
+      \xEAtes en voyage d\u2019affaires ?"
+  - speaker: {fileID: 11400000, guid: fa46dc0c299928f409df11c3c498c33d, type: 2}
+    text: "J\u2019en reviens. Moi qui \xE9ssayais de me d\xE9tendre apr\xE8s cette
+      dure p\xE9riode de n\xE9gociations..."
+  - speaker: {fileID: 11400000, guid: 0ac9cd38d430efc46bc9e72f02bd7c8e, type: 2}
+    text: "Des n\xE9gociations ?"
+  - speaker: {fileID: 11400000, guid: fa46dc0c299928f409df11c3c498c33d, type: 2}
+    text: "J\u2019ai tent\xE9 de contenir un mouvement de gr\xE8ve, mais les n\xE9gociations
+      c\u2019est trop mon truc... Enfin soit, je t\u2019ai dit tout ce que j\u2019en
+      sais."
+  options: []

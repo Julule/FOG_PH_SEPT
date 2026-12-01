@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: f81fbeda897bd354fa190101f40cc7ad, type: 2}
-    text: Ah oui, en terme de hacking, elle sait ce qu'elle fait !
+    text: Oui, en terme de hacking, elle sait ce qu'elle fait !
   options: []

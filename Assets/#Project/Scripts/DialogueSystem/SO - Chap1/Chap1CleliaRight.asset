@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: 7da7494417baac74791d4438af1213d0, type: 2}
-    text: Moi ? Je.. Oui, en vacances chez mon..ma soeur.
+    text: "Moi ? Je.. Oui, en vacances chez mon... ma s\u0153ur."
   options: []

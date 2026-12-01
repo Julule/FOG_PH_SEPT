@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70f99bdbd3c28b544b222382a6078de6, type: 3}
+  m_Name: Chap2Clelia
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: 7da7494417baac74791d4438af1213d0, type: 2}
+    text: Alors inspecteur Poirot, du nouveau ?
+  options:
+  - optionType: 1
+    optionText: "C'est dr\xF4le \xE7a. Selon Matt ce n\u2019est pas une panne, selon
+      vous ce n\u2019est pas un piratage... "
+    nextDialogue: {fileID: 11400000, guid: c3e9a7deb23c8734997116d9d3103b1f, type: 2}
+    clue: "Matt feint de ne pas pouvoir rerouter le train alors qu'il a bien trouv\xE9
+      la panne."
+  - optionType: 0
+    optionText: "AHAH tr\xE8s marrant. Dis-moi je cherche \xE0 savoir.. La femme
+      d\u2019affaires du wagon a l\u2019impression de te reconnna\xEEtre, c\u2019est
+      une erreur ?"
+    nextDialogue: {fileID: 11400000, guid: e0e53ceb41fd1804687cdea534f1c7aa, type: 2}
+    clue: "Cl\xE9lia et Prune sont en conflit."

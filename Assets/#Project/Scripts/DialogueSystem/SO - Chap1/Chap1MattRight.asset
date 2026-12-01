@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: bc97b4d31f91a8a4fad3810dda95572b, type: 2}
-    text: "Je viens de jeter un oeil au moteur, c'est bien ce que je pensais, il
-      fonctionne tr\xE8s bien. Ca doit venir d'ailleurs..."
+    text: "Je viens de jeter un \u0153il au moteur, c'est bien ce que je pensais.
+      Il fonctionne tr\xE8s bien. \xC7a doit venir d'ailleurs..."
   options: []

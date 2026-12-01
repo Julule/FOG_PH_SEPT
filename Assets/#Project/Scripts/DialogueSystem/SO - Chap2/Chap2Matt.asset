@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70f99bdbd3c28b544b222382a6078de6, type: 3}
+  m_Name: Chap2Matt
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: 0ac9cd38d430efc46bc9e72f02bd7c8e, type: 2}
+    text: "Je me suis permise d\u2019entrer, je dois tirer quelques d\xE9tails au
+      clair."
+  - speaker: {fileID: 11400000, guid: bc97b4d31f91a8a4fad3810dda95572b, type: 2}
+    text: "Je ne sais pas ce que tu cherches, mais il n\u2019y a rien \xE0 voir ici."
+  options:
+  - optionType: 1
+    optionText: "Mais nous sommes dans la mauvaise direction depuis un moment maintenant,
+      vous devriez \xEAtre plus inquiet que \xE7a. \r\n"
+    nextDialogue: {fileID: 11400000, guid: 11c09c5f97246314d9ff0e18d46b70a4, type: 2}
+    clue: "Matt n\xE9glige clairement la r\xE9paration du train."
+  - optionType: 0
+    optionText: "Des nouvelles du \xABpiratage\xBB ? \r\n"
+    nextDialogue: {fileID: 11400000, guid: 78dd0ee45a272024494d2f909a17b84a, type: 2}
+    clue: Nouvelle info disponible au tableau de bord, remonte les logs !

@@ -15,5 +15,5 @@ MonoBehaviour:
   lines:
   - speaker: {fileID: 11400000, guid: fa46dc0c299928f409df11c3c498c33d, type: 2}
     text: "Terrible n'est-ce pas ? J'ai bien essay\xE9 de demander au technicien,
-      mais il est tr\xE8s occup\xE9. O\xF9 alors, il m'ignore..."
+      mais il est tr\xE8s occup\xE9. Ou alors, il m'ignore..."
   options: []

@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: 7da7494417baac74791d4438af1213d0, type: 2}
-    text: "Vous pensez \xE0 un bug de pilotage ? Un piratage ? Coroyez-moi je sais
-      ce que je dis, ces machines sont impossibles \xE0 pirater"
+    text: "Vous pensez \xE0 un bug de pilotage ? Un piratage ? Croyez-moi je sais
+      ce que je dis, ces machines sont impossibles \xE0 pirater."
   options: []

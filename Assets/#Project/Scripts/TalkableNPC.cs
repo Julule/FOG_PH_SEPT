@@ -8,6 +8,8 @@ public class TalkableNPC : MonoBehaviour
     // [SerializeField] private GameObject nextButton; // pour prévoir un bouton d'avancée dans le dialogue
     
     public bool alreadyReadDialogue = false;
+    public bool alreadyChosenOption = false;
+
 
     void Start()
     {

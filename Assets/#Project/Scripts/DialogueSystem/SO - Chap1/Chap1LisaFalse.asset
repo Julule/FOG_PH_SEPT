@@ -14,7 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
   - speaker: {fileID: 11400000, guid: f81fbeda897bd354fa190101f40cc7ad, type: 2}
-    text: "Oui... Sa soeur oui. Peut-\xEAtre que le tableau de bord vous donnera
+    text: "Oui... Sa s\u0153ur oui. Peut-\xEAtre que le tableau de bord vous donnera
       plus d'informations ? J'ai entendu l'alerte de nouvel info-service je crois..."
-  optionToRightClue: []
-  optionToFalseClue: []
+  options: []

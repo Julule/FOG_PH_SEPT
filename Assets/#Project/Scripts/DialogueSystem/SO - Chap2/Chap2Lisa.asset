@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70f99bdbd3c28b544b222382a6078de6, type: 3}
+  m_Name: Chap2Lisa
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
+  lines:
+  - speaker: {fileID: 11400000, guid: 0ac9cd38d430efc46bc9e72f02bd7c8e, type: 2}
+    text: "Il y a plusieurs secrets \xE0 bord de ce train.."
+  - speaker: {fileID: 11400000, guid: f81fbeda897bd354fa190101f40cc7ad, type: 2}
+    text: "Oui j\u2019en ai bien l\u2019impression aussi."
+  options:
+  - optionType: 1
+    optionText: "Le contenu des caisses de la cabine est myst\xE9rieux..."
+    nextDialogue: {fileID: 11400000, guid: 4c66a908a07c15b46850e601bcc5988f, type: 2}
+    clue: "Lisa a \xE9t\xE9 dissuad\xE9e d'ouvrir les caisses de la cabine.  "
+  - optionType: 1
+    optionText: "Quelque chose me dit que Cl\xE9lia serait tout \xE0 fait capable
+      de d\xE9tourner ce train, dans ce fameux cas de \xABpiratage impossible\xBB. "
+    nextDialogue: {fileID: 11400000, guid: f7f9f9367c7c2544c85677dc14c72b9c, type: 2}
+    clue: "Cl\xE9lia cache quelque-chose au local technique."

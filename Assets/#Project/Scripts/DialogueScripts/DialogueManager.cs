@@ -51,7 +51,10 @@ public class DialogueManager : MonoBehaviour
             closeDialogueCanvas.gameObject.SetActive(false);
         }
         currentNPC = npc;
-        currentDialogue = dialogueSO;
+        if (npc.alreadyChosenOption == false)
+        {
+            currentDialogue = dialogueSO; // utilise le SO "racine" du NPC(param de TalkButton), sinon, utilise le followup
+        }
         if (currentTalkButton == null)
         {
             currentTalkButton = currentNPC.GetComponentInChildren<Button>();
@@ -65,12 +68,12 @@ public class DialogueManager : MonoBehaviour
         if(dialogueIndex < currentDialogue.lines.Length) // vérifier s'il reste une ligne à afficher avant les options
         {
             gameObject.SetActive(true); // activer le dialogueCanvas (c'est déjà fait au deuxième passage)
+            Debug.Log($" show dialogue = {currentDialogue}, longueur : {currentDialogue.lines.Length}");
+            currentTalkButton.gameObject.SetActive(true); //garder le bouton Parler actif pour terminer le dialogue après les options.
             DialogueLine line = currentDialogue.lines[dialogueIndex];
             portrait.sprite = line.speaker.portrait; 
             actorName.text = line.speaker.actorName;
-            // TypeWriterMachine.Instance.Show(line.speaker.actorName, actorName);
             TypeWriterMachine.Instance.Show(line.text, dialogueText);
-            // dialogueText.text = line.text;
             dialogueIndex++;
         }
         else
@@ -81,40 +84,43 @@ public class DialogueManager : MonoBehaviour
 
     private void ShowChoices()
     {
-        if(currentDialogue.options.Length > 0) // si y'a des options ?
+        
+        if(currentDialogue.options.Length > 0) // il y a des options
         {
-            // Debug.Log($"nb d'options de ce dial : {currentDialogue.options.Length}");
-            for (int i = 0; i < currentDialogue.options.Length; i++) // Pour chaque options, la right et la false 
+            for (int i = 0; i < currentDialogue.options.Length; i++) // Pour chaque option, la right et la false 
             {
-                DialogueOption thisOption = currentDialogue.options[i]; // stocker l'option en question (type, ligne, nextdialogue, clue)
+                DialogueOption thisOption = currentDialogue.options[i]; // stocker le SO de l'option (type, ligne, nextdialogue, clue)
                 string optionClue = thisOption.clue;
                 choiceButtons[i].GetComponentInChildren<TMP_Text>().text = thisOption.optionText;
                 choiceButtons[i].gameObject.SetActive(true);
                 choiceButtons[i].onClick.RemoveAllListeners();
-                choiceButtons[i].onClick.AddListener(() => ChooseOption(thisOption.nextDialogue, optionClue));
-                
+                choiceButtons[i].onClick.AddListener(() =>
+                {
+                    ChooseOption(thisOption.nextDialogue, optionClue);
+                    currentNPC.alreadyChosenOption = true; // Pour que Start connaisse le stade de lecture du dial
+                });
+                    
                 currentTalkButton.gameObject.SetActive(false);
             }
         }
-        else // il n'y a pas d'options. 
+        else // pas d'options. 
         {
-            //Rien 
+            
         }
     }
 
-    private void ChooseOption(DialogueSO followUpDialogue, string optionClue)
+    private void ChooseOption(DialogueSO followUpDialogue, string optionClue) // attribuer le follow up à l'option cliquée
     {
-        if(followUpDialogue == null) // il n'y a pas de dialogueSO dans cette option de dialogue
+        if(followUpDialogue == null)
         {
             // TO DO : Nothing
         }
         else
         {
-            Debug.Log($"Before Start{currentTalkButton}");
             string clueForCard = optionClue;
             InitializeDialogue();
             StartDialogue(followUpDialogue, currentNPC);
-            Debug.Log($"After Start{currentTalkButton}");
+            Debug.Log($"followupDialogue :{followUpDialogue}");
             if (currentNPC.alreadyReadDialogue == false)
             {
                 choiceButtons[0].gameObject.SetActive(false);
@@ -126,11 +132,10 @@ public class DialogueManager : MonoBehaviour
                 {
                     EndDialogue(clueForCard);
                 });
-
-                Debug.Log($"After EndDial{currentTalkButton}");
             }
 
         }
+
     }
 
     private void InitializeDialogue()

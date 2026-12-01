@@ -155,6 +155,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1384846106632001053, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: dialogueSO
+      value: 
+      objectReference: {fileID: 11400000, guid: ce613461177c05646bfd7e2c7fb3e200, type: 2}
     - target: {fileID: 2632804287365709954, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -179,6 +183,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -569.79004
       objectReference: {fileID: 0}
+    - target: {fileID: 4153117740595997872, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: dialogueSO
+      value: 
+      objectReference: {fileID: 11400000, guid: bc234510ce814644f94ec35dffe1a6b1, type: 2}
     - target: {fileID: 4646348106148159981, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -251,6 +259,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -183.625
       objectReference: {fileID: 0}
+    - target: {fileID: 6050535242842489179, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: dialogueSO
+      value: 
+      objectReference: {fileID: 11400000, guid: 4513bd02c34407d4080a167168dbdbec, type: 2}
     - target: {fileID: 6110096060896727069, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -326,6 +338,10 @@ PrefabInstance:
     - target: {fileID: 7287794300392122715, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_Name
       value: GeneralPrefab
+      objectReference: {fileID: 0}
+    - target: {fileID: 7370383567040595037, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7451102092323850900, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_AnchorMax.y
@@ -415,6 +431,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8832424679106070074, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: dialogueSO
+      value: 
+      objectReference: {fileID: 11400000, guid: fd342af9c93740044b034e17cd741d8a, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
