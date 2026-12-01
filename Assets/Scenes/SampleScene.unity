@@ -3592,26 +3592,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 2001342329}
   m_SourcePrefab: {fileID: 100100000, guid: 4e55ff8d1ec27a5408781834d0f61413, type: 3}
---- !u!1 &593630094 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6272768864367759624, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-  m_PrefabInstance: {fileID: 625967126}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &593630096
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 593630094}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bb05597d82c2ef64c82f749e1113ea8d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LightFlicker
-  baseIntensity: 50
-  amplitude: -37.76
-  speed: 11.92
 --- !u!1 &603036753
 GameObject:
   m_ObjectHideFlags: 0
@@ -3757,42 +3737,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 199635674}
     m_Modifications:
-    - target: {fileID: 223981432356997047, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 667587324590556322, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 883555105109572473, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1319863961060339965, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2400224146394336043, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2948470765016218940, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.9912273
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.9912273
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.9912273
-      objectReference: {fileID: 0}
     - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.01280974
@@ -3833,69 +3777,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3655910009525015972, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4261350148346378934, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4280179803229029625, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
       propertyPath: m_Name
-      value: modern_ceiling_lamp_01_4k (1)
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Range
-      value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Intensity
-      value: 30
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Lightmapping
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Shadows.m_Type
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5901092292294378906, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6491840378246096973, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752454017796489931, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8323895551577022546, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8323895551577022546, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 1acf830eb033c0b4ab41fa9ff69b02bb, type: 2}
-    - target: {fileID: 8494153379841367385, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9151884436228670013, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
+      value: Lamp
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6272768864367759624, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1590694138}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
 --- !u!1001 &625967126
 PrefabInstance:
@@ -3905,42 +3794,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 199635674}
     m_Modifications:
-    - target: {fileID: 223981432356997047, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 667587324590556322, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 883555105109572473, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1319863961060339965, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2400224146394336043, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2948470765016218940, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.9912273
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.9912273
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.9912273
-      objectReference: {fileID: 0}
     - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.01280974
@@ -3981,69 +3834,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3655910009525015972, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4261350148346378934, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4280179803229029625, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
       propertyPath: m_Name
-      value: modern_ceiling_lamp_01_4k (2)
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Range
-      value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Intensity
-      value: 30
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Lightmapping
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Shadows.m_Type
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5901092292294378906, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6491840378246096973, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752454017796489931, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8323895551577022546, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8323895551577022546, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 1acf830eb033c0b4ab41fa9ff69b02bb, type: 2}
-    - target: {fileID: 8494153379841367385, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9151884436228670013, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
+      value: Lamp
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6272768864367759624, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 593630096}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
 --- !u!1 &644384702
 GameObject:
@@ -5048,7 +4846,7 @@ GameObject:
   - component: {fileID: 856562214}
   - component: {fileID: 856562215}
   m_Layer: 5
-  m_Name: OpenedJournal
+  m_Name: OpenedJournalBackground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5139,26 +4937,6 @@ RectTransform:
   m_AnchoredPosition: {x: -202.2, y: 24.852001}
   m_SizeDelta: {x: -158.1, y: 93.1}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!1 &988173115 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6272768864367759624, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-  m_PrefabInstance: {fileID: 1727343006640256742}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &988173119
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 988173115}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bb05597d82c2ef64c82f749e1113ea8d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LightFlicker
-  baseIntensity: 30
-  amplitude: 10
-  speed: 11.92
 --- !u!1 &997792678
 GameObject:
   m_ObjectHideFlags: 0
@@ -8334,26 +8112,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
   m_PrefabInstance: {fileID: 618307910}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &1590694136 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6272768864367759624, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-  m_PrefabInstance: {fileID: 618307910}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1590694138
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1590694136}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bb05597d82c2ef64c82f749e1113ea8d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LightFlicker
-  baseIntensity: 50
-  amplitude: -37.76
-  speed: 11.92
 --- !u!1001 &1638601212
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9697,42 +9455,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 199635674}
     m_Modifications:
-    - target: {fileID: 223981432356997047, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 667587324590556322, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 883555105109572473, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1319863961060339965, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2400224146394336043, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2948470765016218940, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.9912273
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.9912273
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.9912273
-      objectReference: {fileID: 0}
     - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.01280974
@@ -9773,69 +9495,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3655910009525015972, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4261350148346378934, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4280179803229029625, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
       propertyPath: m_Name
-      value: modern_ceiling_lamp_01_4k (3)
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Range
-      value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Intensity
-      value: 30
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Lightmapping
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Shadows.m_Type
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5901092292294378906, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6491840378246096973, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752454017796489931, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8323895551577022546, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8323895551577022546, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 1acf830eb033c0b4ab41fa9ff69b02bb, type: 2}
-    - target: {fileID: 8494153379841367385, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9151884436228670013, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
+      value: Lamp
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6272768864367759624, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1918544479}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
 --- !u!1 &1863001213
 GameObject:
@@ -10246,26 +9913,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1888924787}
   m_CullTransparentMesh: 1
---- !u!1 &1918544477 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6272768864367759624, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-  m_PrefabInstance: {fileID: 1861994499}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1918544479
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1918544477}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bb05597d82c2ef64c82f749e1113ea8d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::LightFlicker
-  baseIntensity: 50
-  amplitude: -37.76
-  speed: 11.92
 --- !u!1 &1954992105
 GameObject:
   m_ObjectHideFlags: 0
@@ -11514,42 +11161,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 199635674}
     m_Modifications:
-    - target: {fileID: 223981432356997047, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 667587324590556322, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 883555105109572473, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1319863961060339965, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2400224146394336043, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2948470765016218940, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.9912273
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.9912273
-      objectReference: {fileID: 0}
-    - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.9912273
-      objectReference: {fileID: 0}
     - target: {fileID: 3471589724537544259, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.01280974
@@ -11590,69 +11201,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3655910009525015972, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4261350148346378934, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 4280179803229029625, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
       propertyPath: m_Name
-      value: modern_ceiling_lamp_01_4k
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Range
-      value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Intensity
-      value: 30
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Lightmapping
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 4846445657106107604, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_Shadows.m_Type
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5901092292294378906, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 6491840378246096973, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7752454017796489931, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8323895551577022546, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8323895551577022546, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 1acf830eb033c0b4ab41fa9ff69b02bb, type: 2}
-    - target: {fileID: 8494153379841367385, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9151884436228670013, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      propertyPath: m_CastShadows
-      value: 0
+      value: Lamp
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6272768864367759624, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 988173119}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0e51f89e77d986b48a12534b3537a145, type: 3}
 --- !u!1001 &2638648921370982233
 PrefabInstance:

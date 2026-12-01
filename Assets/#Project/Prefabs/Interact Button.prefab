@@ -400,7 +400,7 @@ GameObject:
   - component: {fileID: 4704404383131626247}
   - component: {fileID: 1262502482852253804}
   m_Layer: 0
-  m_Name: Talk Button
+  m_Name: Interact Button
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
