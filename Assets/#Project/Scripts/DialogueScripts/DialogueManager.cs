@@ -10,6 +10,7 @@ using System.Runtime.ExceptionServices;
 using UnityEngine.PlayerLoop;
 using JetBrains.Annotations;
 using Unity.VisualScripting;
+using NUnit.Framework.Constraints;
 
 public class DialogueManager : MonoBehaviour
 {
@@ -28,6 +29,7 @@ public class DialogueManager : MonoBehaviour
 
     public Button closeDialogueCanvas;
     private Button currentTalkButton;
+    private string currentClue;
 
     private void Awake() // check wether Instance already exists at awake / or destroy.
     {
@@ -51,9 +53,13 @@ public class DialogueManager : MonoBehaviour
             closeDialogueCanvas.gameObject.SetActive(false);
         }
         currentNPC = npc;
-        if (npc.alreadyChosenOption == false)
+        if (npc.alreadyChosenOption == false) // si les options n'ont pas été cliquées
         {
             currentDialogue = dialogueSO; // utilise le SO "racine" du NPC(param de TalkButton), sinon, utilise le followup
+        }
+        else if (npc.alreadyReadDialogue == true)
+        {
+            currentDialogue = dialogueSO;
         }
         if (currentTalkButton == null)
         {
@@ -78,7 +84,7 @@ public class DialogueManager : MonoBehaviour
         }
         else
         {
-            Debug.Log($"plus de lignes");
+            Debug.Log($"ShowDialogue : plus de lignes");
             ShowChoices();
         }
     }
@@ -92,6 +98,7 @@ public class DialogueManager : MonoBehaviour
             {
                 DialogueOption thisOption = currentDialogue.options[i]; // stocker le SO de l'option (type, ligne, nextdialogue, clue)
                 string optionClue = thisOption.clue;
+                currentClue = thisOption.clue;
                 choiceButtons[i].GetComponentInChildren<TMP_Text>().text = thisOption.optionText;
                 choiceButtons[i].gameObject.SetActive(true);
                 choiceButtons[i].onClick.RemoveAllListeners();
@@ -105,21 +112,28 @@ public class DialogueManager : MonoBehaviour
 
             }
         }
-        else // plus d'options. 
+        else // plus d'options (dans le cas ou )
         {
-            Debug.Log($"plus d'options");
-            // EndDialogue(); // ici trouver comment ajouter le param d'indice correspondant
+            Debug.Log($"ShowChoices : pas/plus d'options");
+            //followUpDialogue = null;
+            ChooseOption(null, currentClue); 
         }
     }
 
     private void ChooseOption(DialogueSO followUpDialogue, string optionClue) // attribuer le follow up à l'option cliquée
     {
-        if(currentNPC.alreadyChosenOption == true)
+        Debug.Log($"ChooseOption followup : {followUpDialogue}");
+        if(followUpDialogue == null && currentNPC.alreadyChosenOption == true)
         {
-            // TO DO : Nothing
-            Debug.Log($"pas de listener d'options, ready for enddial");
+            Debug.Log($"ChooseOption : pas de followup + option already chosen, calling Enddial");
+            closeDialogueCanvas.gameObject.SetActive(true); 
+            closeDialogueCanvas.onClick.RemoveAllListeners();
+            closeDialogueCanvas.onClick.AddListener(() =>
+            {
+                EndDialogue(currentClue);
+            });
         }
-        else if(followUpDialogue != null)
+        else
         {
             string clueForCard = optionClue;
             InitializeDialogue();
@@ -150,8 +164,6 @@ public class DialogueManager : MonoBehaviour
     private void EndDialogue(string clueForCard)
     {
         currentTalkButton.gameObject.SetActive(true);
-        
-        // currentTalkButton = null;
         Debug.Log($"endialogue : {clueForCard}");
         dialogueIndex = 0;
         activeDialogue = false;
@@ -164,5 +176,6 @@ public class DialogueManager : MonoBehaviour
         
         currentNPC.alreadyReadDialogue = true;
         currentTalkButton = null;
+        currentClue = null;
     }
 }

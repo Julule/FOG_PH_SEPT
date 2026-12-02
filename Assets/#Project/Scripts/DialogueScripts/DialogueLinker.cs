@@ -32,6 +32,7 @@ public class DialogueLinker : MonoBehaviour
 
         else if(talkableNPC.alreadyReadDialogue == true)
         {
+            Debug.Log("stopdial");
             talkButtonTMP.text = ">>";
             talk = PlayerStateMachine.PlayerStates.Talk;
             stateMachine.SwitchState(talk);

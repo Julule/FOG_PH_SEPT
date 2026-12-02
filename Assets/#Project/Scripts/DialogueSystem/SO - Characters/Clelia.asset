@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Clelia
   m_EditorClassIdentifier: Assembly-CSharp::ActorSO
   actorName: "Cl\xE9lia"
-  portrait: {fileID: 21300000, guid: 7a7340116a79feb4bbc13b6ad3fce4df, type: 3}
+  portrait: {fileID: 21300000, guid: 8a47011c2b45a95449a6c8d836761ff4, type: 3}
