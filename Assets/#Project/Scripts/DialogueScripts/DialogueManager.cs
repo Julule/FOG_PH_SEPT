@@ -78,6 +78,7 @@ public class DialogueManager : MonoBehaviour
         }
         else
         {
+            Debug.Log($"plus de lignes");
             ShowChoices();
         }
     }
@@ -101,21 +102,24 @@ public class DialogueManager : MonoBehaviour
                 });
                     
                 currentTalkButton.gameObject.SetActive(false);
+
             }
         }
-        else // pas d'options. 
+        else // plus d'options. 
         {
-            
+            Debug.Log($"plus d'options");
+            // EndDialogue(); // ici trouver comment ajouter le param d'indice correspondant
         }
     }
 
     private void ChooseOption(DialogueSO followUpDialogue, string optionClue) // attribuer le follow up à l'option cliquée
     {
-        if(followUpDialogue == null)
+        if(currentNPC.alreadyChosenOption == true)
         {
             // TO DO : Nothing
+            Debug.Log($"pas de listener d'options, ready for enddial");
         }
-        else
+        else if(followUpDialogue != null)
         {
             string clueForCard = optionClue;
             InitializeDialogue();
@@ -126,7 +130,7 @@ public class DialogueManager : MonoBehaviour
                 choiceButtons[0].gameObject.SetActive(false);
                 choiceButtons[1].gameObject.SetActive(false);
                 choiceButtons[0].onClick.RemoveAllListeners();
-                closeDialogueCanvas.gameObject.SetActive(true);
+                closeDialogueCanvas.gameObject.SetActive(true); 
                 closeDialogueCanvas.onClick.RemoveAllListeners();
                 closeDialogueCanvas.onClick.AddListener(() =>
                 {
