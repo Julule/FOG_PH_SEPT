@@ -160,6 +160,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1906891441631757302, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_text
+      value: '[14:2:02] / Info Service : Rapport d''incident technique est disponible.'
+      objectReference: {fileID: 0}
     - target: {fileID: 2632804287365709954, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -328,6 +332,22 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -183.625
       objectReference: {fileID: 0}
+    - target: {fileID: 6741592662086795427, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_fontColor.b
+      value: 0.2713154
+      objectReference: {fileID: 0}
+    - target: {fileID: 6741592662086795427, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_fontColor.g
+      value: 0.8361046
+      objectReference: {fileID: 0}
+    - target: {fileID: 6741592662086795427, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_fontColor.r
+      value: 0.8584906
+      objectReference: {fileID: 0}
+    - target: {fileID: 6741592662086795427, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4282766811
+      objectReference: {fileID: 0}
     - target: {fileID: 7287794300392122715, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_Name
       value: GeneralPrefab
@@ -421,7 +441,8 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 8958750338575054757, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 7075605359907243751, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
@@ -443,9 +464,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 0}
     - targetCorrespondingSourceObject: {fileID: 3705436085073023214, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 0}
-    - targetCorrespondingSourceObject: {fileID: 8958750338575054757, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
   m_SourcePrefab: {fileID: 100100000, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}

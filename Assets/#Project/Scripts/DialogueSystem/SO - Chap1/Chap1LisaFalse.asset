@@ -15,5 +15,6 @@ MonoBehaviour:
   lines:
   - speaker: {fileID: 11400000, guid: f81fbeda897bd354fa190101f40cc7ad, type: 2}
     text: "Oui... Sa s\u0153ur oui. Peut-\xEAtre que le tableau de bord vous donnera
-      plus d'informations ? J'ai entendu l'alerte de nouvel info-service je crois..."
+      plus d'informations ? J'ai entendu l'alerte de nouvel info-service. Les nouveaux
+      logs appara\xEEssent en jaune. "
   options: []

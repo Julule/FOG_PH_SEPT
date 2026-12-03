@@ -13,11 +13,14 @@ public class JournalManager : MonoBehaviour
     [SerializeField] private GameObject page1Content;
     [SerializeField] private GameObject page2Content;
     //[SerializeField] private GameObject closeButton;
-
     List<GameObject> journalPages = new();
     [SerializeField] private Transform gridParent; // l'objet qui porte le GridLayoutGroup
     [SerializeField] private ClueCard cardPrefab;
+    [SerializeField] private InfoSO currentInfo;
     private GameObject currentpage;
+    private int cardCount;
+
+    [SerializeField] private InfoBulleEvent infoBulleEvent;
     void Awake()
     {
         if (Instance != null && Instance != this)
@@ -86,7 +89,13 @@ public class JournalManager : MonoBehaviour
         Debug.Log($"CreateCard : {clue}");
         string thisclue = clue;
         ClueCard card = Instantiate(cardPrefab, gridParent);
+        cardCount++;
         card.FillCard(thisclue);
+        if(cardCount == 4)
+        {
+            Debug.Log("card count 4, ready Show info");
+            infoBulleEvent.ShowInfo(currentInfo);
+        }
     }
 
     public void AccusationTrigger()
