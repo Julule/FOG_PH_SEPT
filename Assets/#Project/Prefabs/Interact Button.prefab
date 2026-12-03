@@ -85,7 +85,7 @@ MonoBehaviour:
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
   m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 1
+  m_PresetInfoIsWorld: 0
 --- !u!114 &6515948258189802019
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -308,7 +308,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: c19dc3e61e42ee2468fe72b763a975ba, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 275c103eb15056c46851dd0f45288e26, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -389,6 +389,8 @@ MonoBehaviour:
   stateMachine: {fileID: 0}
   dialogueSO: {fileID: 11400000, guid: a9a9a3f3ef423984c9c9903d23b442d1, type: 2}
   stopdialogueSO: {fileID: 11400000, guid: 10869ca54f9473744b53e7d7566bfa1f, type: 2}
+  talkButtonTMP: {fileID: 0}
+  talkButtonText: 
 --- !u!1 &7906908135540765429
 GameObject:
   m_ObjectHideFlags: 0

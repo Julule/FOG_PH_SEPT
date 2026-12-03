@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Chap2CleliaFalse
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSO
   lines:
-  - speaker: {fileID: 0}
+  - speaker: {fileID: 11400000, guid: 7da7494417baac74791d4438af1213d0, type: 2}
     text: "Oui enfin, je sais pas ce qu'il t'a dit, mais je sais tr\xE8s bien que
       Matt n\u2019a jamais \xE9chou\xE9 \xE0 r\xE9parer ce moteur. Avant aujourd\u2019hui."
   options: []

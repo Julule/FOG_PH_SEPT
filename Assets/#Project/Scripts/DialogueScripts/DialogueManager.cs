@@ -168,10 +168,14 @@ public class DialogueManager : MonoBehaviour
         dialogueIndex = 0;
         activeDialogue = false;
         gameObject.SetActive(false); // désactiver le dialogueCanvas
-        if (currentNPC.alreadyReadDialogue == false)
+        if (currentNPC.alreadyReadDialogue == false) 
         {
             JournalManager.Instance.CreateCard(clueForCard);
             JournalManager.Instance.OpenJournal(cluesPage);
+        }
+        else
+        {
+            stateMachine.SwitchState(PlayerStateMachine.PlayerStates.Walk);
         }
         
         currentNPC.alreadyReadDialogue = true;
