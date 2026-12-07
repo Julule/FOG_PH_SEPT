@@ -229,46 +229,6 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1296509620634510620, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      propertyPath: m_fontSize
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 1296509620634510620, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      propertyPath: m_margin.w
-      value: 119.32069
-      objectReference: {fileID: 0}
-    - target: {fileID: 1296509620634510620, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      propertyPath: m_margin.x
-      value: 136.17749
-      objectReference: {fileID: 0}
-    - target: {fileID: 1296509620634510620, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      propertyPath: m_margin.y
-      value: 29.961105
-      objectReference: {fileID: 0}
-    - target: {fileID: 1296509620634510620, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      propertyPath: m_margin.z
-      value: 382.58704
-      objectReference: {fileID: 0}
-    - target: {fileID: 1296509620634510620, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      propertyPath: m_fontAsset
-      value: 
-      objectReference: {fileID: 11400000, guid: 642e885cf7e1ffa44b19b0586166b10c, type: 2}
-    - target: {fileID: 1296509620634510620, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      propertyPath: m_fontSizeBase
-      value: 40
-      objectReference: {fileID: 0}
-    - target: {fileID: 1296509620634510620, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      propertyPath: m_sharedMaterial
-      value: 
-      objectReference: {fileID: 4409015598311528596, guid: 642e885cf7e1ffa44b19b0586166b10c, type: 2}
-    - target: {fileID: 1296509620634510620, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      propertyPath: m_hasFontAssetChanged
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1296509620634510620, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      propertyPath: m_characterHorizontalScale
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 1314254982123786800, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_IsActive
       value: 0
@@ -464,10 +424,6 @@ PrefabInstance:
     - target: {fileID: 6516473665241391449, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_SizeDelta.x
       value: 613.89
-      objectReference: {fileID: 0}
-    - target: {fileID: 6629746795398908552, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6741592662086795427, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_fontColor.b

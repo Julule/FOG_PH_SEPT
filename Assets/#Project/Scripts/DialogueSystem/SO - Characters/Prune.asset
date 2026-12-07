@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Prune
   m_EditorClassIdentifier: Assembly-CSharp::ActorSO
   actorName: Prune
-  portrait: {fileID: 21300000, guid: 590647a2429d11043856c7bf5d19c466, type: 3}
+  portrait: {fileID: 21300000, guid: 4d43150c3f01ad74d9c0206575dc917f, type: 3}

@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Matt
   m_EditorClassIdentifier: Assembly-CSharp::ActorSO
   actorName: Matt
-  portrait: {fileID: 21300000, guid: 1320c43cb32e32e4d8cc180901017640, type: 3}
+  portrait: {fileID: 21300000, guid: 0b8f10d7cecd7454995dfb2b32565ffc, type: 3}

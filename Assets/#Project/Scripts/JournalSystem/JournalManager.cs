@@ -113,8 +113,8 @@ public class JournalManager : MonoBehaviour
             ClueCard card = Instantiate(cardPrefab, gridParentChapter2);
             card.FillCard(thisclue);
         }
-        // cardCount++;
-        cardCount = 4;
+        cardCount++;
+        // cardCount = 4;
         if(cardCount == 4)
         {
             Debug.Log("card count 4, ready Show info");
