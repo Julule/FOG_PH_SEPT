@@ -1,5 +1,8 @@
 using System.Collections.Generic;
+using System.ComponentModel.Design;
+using JetBrains.Annotations;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 
 public class JournalManager : MonoBehaviour
@@ -14,7 +17,8 @@ public class JournalManager : MonoBehaviour
     [SerializeField] private GameObject page2Content;
     //[SerializeField] private GameObject closeButton;
     List<GameObject> journalPages = new();
-    [SerializeField] private Transform gridParent; // l'objet qui porte le GridLayoutGroup
+    [SerializeField] private Transform gridParentChapter1;
+    [SerializeField] private Transform gridParentChapter2; 
     [SerializeField] private ClueCard cardPrefab;
     [SerializeField] private InfoSO currentInfo;
     private GameObject currentpage;
@@ -43,6 +47,16 @@ public class JournalManager : MonoBehaviour
         foreach(GameObject page in journalPages)
         {
             page.SetActive(false);
+        }
+
+        if (CardData.cluesList.Count > 0)
+        {
+            Debug.Log("Insatncaition des cartes du chap 1");
+            foreach(string clue in CardData.cluesList)
+            {
+                ClueCard cardprefab = Instantiate(cardPrefab, gridParentChapter1);
+                cardprefab.FillCard(clue);
+            }
         }
     }
     public void OpenJournal(GameObject targetPage) // méthode propre au manager, le state en comporte une autre.
@@ -86,11 +100,21 @@ public class JournalManager : MonoBehaviour
 
     public void CreateCard(string clue)
     {
-        Debug.Log($"CreateCard : {clue}");
         string thisclue = clue;
-        ClueCard card = Instantiate(cardPrefab, gridParent);
-        cardCount++;
-        card.FillCard(thisclue);
+        Scene activeScene = SceneManager.GetActiveScene();
+        Debug.Log(activeScene.name);
+        if (activeScene.name == "Chapter 1")
+        {
+            ClueCard card = Instantiate(cardPrefab, gridParentChapter1);
+            card.FillCard(thisclue);
+        }
+        else if (activeScene.name == "Chapter 2")
+        {
+            ClueCard card = Instantiate(cardPrefab, gridParentChapter2);
+            card.FillCard(thisclue);
+        }
+        // cardCount++;
+        cardCount = 4;
         if(cardCount == 4)
         {
             Debug.Log("card count 4, ready Show info");

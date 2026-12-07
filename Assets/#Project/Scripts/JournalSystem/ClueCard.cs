@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using System.Collections.Generic;
 
 public class ClueCard : MonoBehaviour
 {
@@ -9,5 +10,6 @@ public class ClueCard : MonoBehaviour
     {
         clueText = GetComponentInChildren<TMP_Text>();
         clueText.text = clue;
+        CardData.cluesList.Add(clue);
     }
 }

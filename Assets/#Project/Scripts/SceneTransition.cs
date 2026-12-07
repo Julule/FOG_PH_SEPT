@@ -11,11 +11,13 @@ public class ScreenTransition : MonoBehaviour
     string transitionProperty = "_Transition";
     [SerializeField] float duration;
 
-    public UnityEvent onFadeInDone;
-    public UnityEvent onFadeOutDone;
+    public UnityEvent onFadeInDone; // pour trigger le fade out
 
     [SerializeField] Texture2D fadeInTexture;
     [SerializeField] Texture2D fadeOutTexture;
+
+    private bool stateChap1;
+
 
     string textureProperty = "_Texture";
     float _transition;
@@ -23,14 +25,23 @@ public class ScreenTransition : MonoBehaviour
         get {return _transition ;}
         set{
             if(_transition != value)
+            {
                 _transition = value;
                 transitionMaterial.SetFloat(transitionProperty, value);
+            }
             }
     }
     void Start()
     {
-        Transition = 1f;
-        StartCoroutine(FadeIn());
+        if (stateChap1 == true)
+        {
+            
+        }
+        else
+        {
+            Transition = 1f;
+            StartCoroutine(FadeIn());
+        }
     }
 
     IEnumerator FadeIn()
@@ -60,8 +71,8 @@ public class ScreenTransition : MonoBehaviour
         }
 
         Transition = 1;
-        onFadeOutDone?.Invoke();
         SceneManager.LoadScene(sceneName);
+        stateChap1 = false;
     }
 
 }
