@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6309ae850d2f4824b8797bcd1b6e6d28, type: 3}
   m_Name: Clelia
   m_EditorClassIdentifier: Assembly-CSharp::ActorSO
-  actorName: "Cl\xE9lia"
+  actorName: Clelia
   portrait: {fileID: 21300000, guid: 90e9cbaad568d89418fcbf5294f3c8a1, type: 3}

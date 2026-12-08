@@ -21,7 +21,14 @@ public class InfoBulleEvent : MonoBehaviour
     public void TriggerTransition(string sceneName)
     {
         //transition.gameObject.SetActive(true);
-        transition.TransitionTo(sceneName);
+        if (CardData.cluesList.Count == 4)
+        {
+            transition.TransitionTo(sceneName); 
+        }
+        else
+        {
+            gameObject.SetActive(false);
+        }
     }
 
 }

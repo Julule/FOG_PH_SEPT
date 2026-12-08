@@ -51,7 +51,7 @@ public class JournalManager : MonoBehaviour
 
         if (CardData.cluesList.Count > 0)
         {
-            Debug.Log("Insatncaition des cartes du chap 1");
+            Debug.Log("Instanciation des cartes du chap 1");
             foreach(string clue in CardData.cluesList)
             {
                 ClueCard cardprefab = Instantiate(cardPrefab, gridParentChapter1);
@@ -117,7 +117,6 @@ public class JournalManager : MonoBehaviour
         // cardCount = 4;
         if(cardCount == 4)
         {
-            Debug.Log("card count 4, ready Show info");
             infoBulleEvent.ShowInfo(currentInfo);
         }
     }
