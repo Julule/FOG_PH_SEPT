@@ -261,6 +261,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1693838617058901755, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e5246b6c0962f042971a9d2130114ca, type: 2}
     - target: {fileID: 1906891441631757302, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_text
       value: '[14:2:02] / Info Service : Rapport d''incident technique est disponible.'
@@ -268,6 +272,26 @@ PrefabInstance:
     - target: {fileID: 1937858553490111191, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_LocalPosition.z
       value: -71
+      objectReference: {fileID: 0}
+    - target: {fileID: 2576811838000889339, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2576811838000889339, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.22
+      objectReference: {fileID: 0}
+    - target: {fileID: 2576811838000889339, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 16.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2576811838000889339, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2576811838000889339, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -3.5
       objectReference: {fileID: 0}
     - target: {fileID: 2632804287365709954, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_AnchorMax.y
@@ -325,6 +349,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: 0.000000033527197
       objectReference: {fileID: 0}
+    - target: {fileID: 3965439139046338839, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e5246b6c0962f042971a9d2130114ca, type: 2}
     - target: {fileID: 4646348106148159981, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -349,6 +377,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4888674385984958560, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_NavMeshData
+      value: 
+      objectReference: {fileID: 23800000, guid: 168df5e3afef63e4896ee3d5a5c58254, type: 2}
     - target: {fileID: 4983617238596528424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -661,6 +693,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 9000165921869502093, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7e5246b6c0962f042971a9d2130114ca, type: 2}
     - target: {fileID: 9071761407620878852, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: 'allTexts.Array.data[4]'
       value: 
