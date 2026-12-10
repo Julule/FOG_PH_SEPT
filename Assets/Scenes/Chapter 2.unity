@@ -163,6 +163,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'allClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 636f453fcac036f4591c6c69dc5ef229, type: 3}
     - target: {fileID: 1240777802586624602, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: talkButton
       value: 
@@ -365,11 +369,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5713744831017143327, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -118110850
+      value: 0.291
       objectReference: {fileID: 0}
     - target: {fileID: 5713744831017143327, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -22958410
+      value: 4.977
       objectReference: {fileID: 0}
     - target: {fileID: 5782731539864317577, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_Color.b
@@ -538,15 +542,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7622906131095059550, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.7622033e+10
+      value: 2.33
       objectReference: {fileID: 0}
     - target: {fileID: 7622906131095059550, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.8410154e+10
+      value: -0.03
       objectReference: {fileID: 0}
     - target: {fileID: 7622906131095059550, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -4607.943
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7704834118762745417, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_Colors.m_NormalColor.b

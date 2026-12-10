@@ -372,8 +372,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -230.8}
-  m_SizeDelta: {x: 298.27, y: 84.5}
+  m_AnchoredPosition: {x: 687, y: -410}
+  m_SizeDelta: {x: 212.9, y: 84.5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &370840201
 MonoBehaviour:
@@ -451,7 +451,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: cc6b023c98b3f4b4991b1598799e7073, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c19dc3e61e42ee2468fe72b763a975ba, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -700,7 +700,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &913064303
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -861,8 +861,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Jouer
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 642e885cf7e1ffa44b19b0586166b10c, type: 2}
-  m_sharedMaterial: {fileID: 4409015598311528596, guid: 642e885cf7e1ffa44b19b0586166b10c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6e1b13c63fe52774f81390bea0548807, type: 2}
+  m_sharedMaterial: {fileID: -4656887819786678469, guid: 6e1b13c63fe52774f81390bea0548807, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -886,8 +886,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 55
+  m_fontSizeBase: 55
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1114,8 +1114,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -127.6}
-  m_SizeDelta: {x: 298.27, y: 84.5}
+  m_AnchoredPosition: {x: 687, y: -289}
+  m_SizeDelta: {x: 212.9, y: 84.5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1371763483
 MonoBehaviour:
@@ -1193,7 +1193,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: cc6b023c98b3f4b4991b1598799e7073, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c19dc3e61e42ee2468fe72b763a975ba, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1686,8 +1686,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Cr\xE9dits"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 642e885cf7e1ffa44b19b0586166b10c, type: 2}
-  m_sharedMaterial: {fileID: 4409015598311528596, guid: 642e885cf7e1ffa44b19b0586166b10c, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6e1b13c63fe52774f81390bea0548807, type: 2}
+  m_sharedMaterial: {fileID: -4656887819786678469, guid: 6e1b13c63fe52774f81390bea0548807, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1711,8 +1711,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 55
+  m_fontSizeBase: 55
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1821,7 +1821,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 8d344000a077f5d469bf39089272a40e, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c65446d63bfbd894a8f7b76c1bfce25d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

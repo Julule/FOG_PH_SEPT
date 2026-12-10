@@ -298,6 +298,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -0.0011294102
       objectReference: {fileID: 0}
+    - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'allClips.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 636f453fcac036f4591c6c69dc5ef229, type: 3}
     - target: {fileID: 1070364307269963116, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_LocalPosition.y
       value: 18.770977
@@ -762,6 +766,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8814588336431623942, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_Materials.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8814588336431623942, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d8e3c57a41a2afc47b9cdb8ad521ae4f, type: 2}
     - target: {fileID: 9000165921869502093, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

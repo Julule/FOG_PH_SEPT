@@ -330,10 +330,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -291.0,
-            "y": -2003.0,
-            "width": 129.99996948242188,
-            "height": 118.0
+            "x": -240.79998779296876,
+            "y": -2069.599853515625,
+            "width": 130.39996337890626,
+            "height": 117.5999755859375
         }
     },
     "m_Slots": [
@@ -468,10 +468,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -782.0,
-            "y": -1463.0001220703125,
-            "width": 186.0,
-            "height": 142.0001220703125
+            "x": -908.0000610351563,
+            "y": -1618.400146484375,
+            "width": 185.60003662109376,
+            "height": 141.5999755859375
         }
     },
     "m_Slots": [
@@ -780,10 +780,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1090.0,
-            "y": -1475.0,
-            "width": 126.00006103515625,
-            "height": 117.9998779296875
+            "x": -1265.6002197265625,
+            "y": -1618.400146484375,
+            "width": 125.60009765625,
+            "height": 117.5999755859375
         }
     },
     "m_Slots": [
@@ -887,10 +887,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -650.0,
-            "y": -1905.0,
-            "width": 206.0,
-            "height": 130.0
+            "x": -754.39990234375,
+            "y": -2069.599853515625,
+            "width": 208.0,
+            "height": 311.9998779296875
         }
     },
     "m_Slots": [
@@ -902,7 +902,7 @@
         "surface direction"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": false,
+    "m_PreviewExpanded": true,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 2,
     "m_CustomColors": {
@@ -996,10 +996,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -744.0,
-            "y": -1620.0001220703125,
-            "width": 126.0,
-            "height": 118.0001220703125
+            "x": -848.0000610351563,
+            "y": -1777.60009765625,
+            "width": 125.60003662109375,
+            "height": 117.60009765625
         }
     },
     "m_Slots": [
@@ -1375,7 +1375,7 @@
     "m_Hidden": false,
     "m_PerRendererData": false,
     "m_customAttributes": [],
-    "m_Value": 0.8199999928474426,
+    "m_Value": 0.10000000149011612,
     "m_FloatType": 0,
     "m_LiteralFloatMode": false,
     "m_RangeValues": {
@@ -1495,10 +1495,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1263.0,
-            "y": -1419.0,
+            "x": -1438.400146484375,
+            "y": -1562.400146484375,
             "width": 124.0,
-            "height": 173.0
+            "height": 172.7999267578125
         }
     },
     "m_Slots": [
@@ -1565,10 +1565,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -533.0,
-            "y": -2054.0,
-            "width": 206.0,
-            "height": 130.0
+            "x": -522.4000244140625,
+            "y": -2444.0,
+            "width": 207.99993896484376,
+            "height": 312.0
         }
     },
     "m_Slots": [
@@ -1580,7 +1580,7 @@
         "location"
     ],
     "m_Precision": 1,
-    "m_PreviewExpanded": false,
+    "m_PreviewExpanded": true,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 2,
     "m_CustomColors": {
@@ -1765,10 +1765,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -421.0000305175781,
-            "y": -1865.0,
-            "width": 130.00003051757813,
-            "height": 118.0
+            "x": -509.59991455078127,
+            "y": -2059.19970703125,
+            "width": 208.00003051757813,
+            "height": 301.599853515625
         }
     },
     "m_Slots": [
@@ -1788,7 +1788,7 @@
         "x"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": false,
+    "m_PreviewExpanded": true,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -1856,10 +1856,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1247.9998779296875,
-            "y": -1475.0,
-            "width": 109.0,
-            "height": 34.0
+            "x": -1424.0001220703125,
+            "y": -1618.400146484375,
+            "width": 109.5999755859375,
+            "height": 33.5999755859375
         }
     },
     "m_Slots": [
@@ -1892,10 +1892,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -939.0,
-            "y": -1516.0,
-            "width": 128.0,
-            "height": 94.0
+            "x": -1116.0,
+            "y": -1652.8001708984375,
+            "width": 127.9998779296875,
+            "height": 93.5999755859375
         }
     },
     "m_Slots": [
@@ -1928,10 +1928,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -546.9999389648438,
-            "y": -1679.0,
-            "width": 126.0,
-            "height": 118.0
+            "x": -672.0000610351563,
+            "y": -1719.2001953125,
+            "width": 208.00003051757813,
+            "height": 301.60009765625
         }
     },
     "m_Slots": [
@@ -1951,7 +1951,7 @@
         "x"
     ],
     "m_Precision": 0,
-    "m_PreviewExpanded": false,
+    "m_PreviewExpanded": true,
     "m_DismissedVersion": 0,
     "m_PreviewMode": 0,
     "m_CustomColors": {
@@ -2026,10 +2026,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -898.0000610351563,
-            "y": -1608.9998779296875,
+            "x": -995.2000122070313,
+            "y": -1794.4000244140625,
             "width": 116.0,
-            "height": 34.0
+            "height": 33.5999755859375
         }
     },
     "m_Slots": [
