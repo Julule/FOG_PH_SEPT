@@ -3510,7 +3510,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: System logs - complete wrap-up
+  m_text: "[14:00:33] Initialisation auto-pilotage AEROLINE-7. Contr\xF4les & Gyroscopes
+    : OK. D\xE9part autoris\xE9, voie A-12."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9902b7e7a93acc842bad97869d267bb7, type: 2}
   m_sharedMaterial: {fileID: -7509215482953728619, guid: 9902b7e7a93acc842bad97869d267bb7, type: 2}
@@ -4362,7 +4363,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5372424908712083057}
   m_LocalRotation: {x: 0.0000027616286, y: -0.38267905, z: -0.9238814, w: 0.0000010816243}
-  m_LocalPosition: {x: 0, y: 0, z: 0.00118}
+  m_LocalPosition: {x: 0, y: 0, z: 0.00055}
   m_LocalScale: {x: 0.21, y: 0.21, z: 0.21}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -4370,7 +4371,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 315.001, y: 0, z: -180}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.00023, y: -0.00047}
+  m_AnchoredPosition: {x: 0.00115, y: 0.00061}
   m_SizeDelta: {x: 20.65, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &7605861030950425849
@@ -4442,7 +4443,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 14:02:32 Travel altitude reached
+  m_text: "[14:02:32] Prochaine jonction a\xE9rienne dans 14 km."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9902b7e7a93acc842bad97869d267bb7, type: 2}
   m_sharedMaterial: {fileID: -7509215482953728619, guid: 9902b7e7a93acc842bad97869d267bb7, type: 2}
@@ -6446,7 +6447,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7953768287608805160}
   m_LocalRotation: {x: 0.0000027616286, y: -0.38267905, z: -0.9238814, w: 0.0000010816243}
-  m_LocalPosition: {x: 0, y: 0, z: 0.00176}
+  m_LocalPosition: {x: 0, y: 0, z: 0.00125}
   m_LocalScale: {x: 0.21, y: 0.21, z: 0.21}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -6454,7 +6455,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 315.001, y: 0, z: -180}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.00023, y: -0.00047}
+  m_AnchoredPosition: {x: 0.00073, y: 0.00006}
   m_SizeDelta: {x: 20.65, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &8604585133787607173
@@ -6526,8 +6527,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 14:01:05 Motor Launch -- Check ignition -- Check fuel levels -- Safety
-    functions -- OS signature ok
+  m_text: "[14:01:05] D\xE9collage quai effectu\xE9. Altitude de croisi\xE8re atteint.
+    Vitesse : 140 km/h. Conditions m\xE9t\xE9o : vent lat\xE9ral faible, 12 km/h."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9902b7e7a93acc842bad97869d267bb7, type: 2}
   m_sharedMaterial: {fileID: -7509215482953728619, guid: 9902b7e7a93acc842bad97869d267bb7, type: 2}
@@ -7644,16 +7645,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8887304711457403267}
-  m_LocalRotation: {x: 0.0000027616286, y: -0.38267905, z: -0.9238814, w: 0.0000010816243}
-  m_LocalPosition: {x: 0, y: 0, z: 0.00094}
+  m_LocalRotation: {x: 0.0000025968222, y: -0.4999957, z: -0.86602795, w: 0.000001432835}
+  m_LocalPosition: {x: 0, y: 0, z: -0.00005}
   m_LocalScale: {x: 0.21, y: 0.21, z: 0.21}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 3467833388389859113}
-  m_LocalEulerAnglesHint: {x: 315.001, y: 0, z: -180}
+  m_LocalEulerAnglesHint: {x: 300.001, y: -0.001, z: -179.999}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0.00023, y: -0.00047}
+  m_AnchoredPosition: {x: 0.00147, y: 0.00058}
   m_SizeDelta: {x: 20.65, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!23 &476449437720565636
@@ -7725,7 +7726,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "14:16:20 [Service info] To all crew members, from base : \n\"Proc\xE9dure
+  m_text: "|14:16:20] [Info Service] A tout l'\xE9quipage \xE0 bord : \n\"Proc\xE9dure
     de routine : inspection compl\xE8te du chargement par la douane \xE0 l'arriv\xE9e.\""
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 9902b7e7a93acc842bad97869d267bb7, type: 2}
@@ -7792,7 +7793,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 10.315533, y: 2.4953651, z: 10.318059, w: 2.5027137}
+  m_margin: {x: 10.315533, y: 2.4953651, z: 10.318059, w: 2.4980092}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
