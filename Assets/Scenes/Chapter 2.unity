@@ -119,6 +119,71 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &69584013 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7562067903660201405, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+  m_PrefabInstance: {fileID: 186818493}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &69584014 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4725716907692757724, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+  m_PrefabInstance: {fileID: 186818493}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &69584015 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 96046670230078874, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+  m_PrefabInstance: {fileID: 186818493}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &69584016 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1937858553490111191, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+  m_PrefabInstance: {fileID: 186818493}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &69584017
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 69584013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92340b567bf3ba14baa0233103e6e2d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterOrientation
+  player: {fileID: 69584016}
+  influence: 0.6
+  maxAngle: 20
+--- !u!114 &69584018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 69584014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92340b567bf3ba14baa0233103e6e2d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterOrientation
+  player: {fileID: 69584016}
+  influence: 0.6
+  maxAngle: 20
+--- !u!114 &69584019
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 69584015}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92340b567bf3ba14baa0233103e6e2d2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterOrientation
+  player: {fileID: 69584016}
+  influence: 0.6
+  maxAngle: 20
 --- !u!1001 &186818493
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -163,10 +228,18 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 475691719910391764, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: influence
+      value: 0.6
+      objectReference: {fileID: 0}
     - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: 'allClips.Array.data[0]'
       value: 
       objectReference: {fileID: 8300000, guid: 636f453fcac036f4591c6c69dc5ef229, type: 3}
+    - target: {fileID: 1190047374321628739, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.58
+      objectReference: {fileID: 0}
     - target: {fileID: 1240777802586624602, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: talkButton
       value: 
@@ -703,6 +776,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8887304711457403267, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       insertIndex: -1
       addedObject: {fileID: 0}
+    - targetCorrespondingSourceObject: {fileID: 96046670230078874, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 69584019}
+    - targetCorrespondingSourceObject: {fileID: 4725716907692757724, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 69584018}
+    - targetCorrespondingSourceObject: {fileID: 7562067903660201405, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 69584017}
   m_SourcePrefab: {fileID: 100100000, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
 --- !u!108 &186818494 stripped
 Light:
