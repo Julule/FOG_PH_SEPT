@@ -228,6 +228,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 335835805127848231, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 475691719910391764, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: influence
       value: 0.6
@@ -238,7 +242,23 @@ PrefabInstance:
       objectReference: {fileID: 8300000, guid: 636f453fcac036f4591c6c69dc5ef229, type: 3}
     - target: {fileID: 1190047374321628739, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 3.58
+      value: 8.137756
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190047374321628739, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -7.2099915
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190047374321628739, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -23.840034
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190047374321628739, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.30969554
+      objectReference: {fileID: 0}
+    - target: {fileID: 1190047374321628739, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.95083576
       objectReference: {fileID: 0}
     - target: {fileID: 1240777802586624602, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: talkButton
