@@ -280,7 +280,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 335835805127848231, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 399825666034994650, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: startText
@@ -302,6 +302,38 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -0.0011294102
       objectReference: {fileID: 0}
+    - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: allClips.Array.size
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'allClips.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 7f19670b7d1e8dc45873008629dc8706, type: 3}
+    - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'allClips.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 3c0f964280bd2a14186e27f0e65e612d, type: 3}
+    - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'allClips.Array.data[4]'
+      value: 
+      objectReference: {fileID: 8300000, guid: db4e932878b9f4a41ad7abd28c9e5fd1, type: 3}
+    - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'allClips.Array.data[5]'
+      value: 
+      objectReference: {fileID: 8300000, guid: d623b75bbbf635d4ea59e6be5c94f416, type: 3}
+    - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'allClips.Array.data[6]'
+      value: 
+      objectReference: {fileID: 8300000, guid: 86aae4170739ae547936f7fc1efd4d32, type: 3}
+    - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'allClips.Array.data[7]'
+      value: 
+      objectReference: {fileID: 8300000, guid: b707a52b3659c754aa4011a74b3ed834, type: 3}
+    - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: 'allClips.Array.data[8]'
+      value: 
+      objectReference: {fileID: 8300000, guid: d0fd26acf18ff914e99fa238974211f5, type: 3}
     - target: {fileID: 1070364307269963116, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_LocalPosition.y
       value: 18.770977

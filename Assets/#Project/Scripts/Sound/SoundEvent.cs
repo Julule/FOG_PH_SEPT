@@ -17,18 +17,13 @@ public class SoundEvent : MonoBehaviour
     public void PlayRandomSound()
     {
         
-        if (i == 0)
+        if (i == allClips.Count)
         {
-            source.Stop();
-            source.PlayOneShot(allClips[1]);
-            i = 1;
-        }
-        else if (i == 1)
-        {
-            source.Stop();
-            source.PlayOneShot(allClips[0]);
             i = 0;
         }
+        source.Stop();
+        source.PlayOneShot(allClips[i]);
+        i++;
     }
 
     public void StopSound()
