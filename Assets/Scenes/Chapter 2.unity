@@ -236,6 +236,14 @@ PrefabInstance:
       propertyPath: influence
       value: 0.6
       objectReference: {fileID: 0}
+    - target: {fileID: 610255281306339112, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1367100395}
+    - target: {fileID: 610255281306339112, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OpenJournal
+      objectReference: {fileID: 0}
     - target: {fileID: 824450385559326424, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: 'allClips.Array.data[0]'
       value: 
@@ -266,7 +274,7 @@ PrefabInstance:
       objectReference: {fileID: 545636069}
     - target: {fileID: 1314254982123786800, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1384846106632001053, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: dialogueSO
@@ -343,7 +351,7 @@ PrefabInstance:
     - target: {fileID: 3734889047514197918, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: currentInfo
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 11400000, guid: b934ce7586fe5054c998eea44ac80091, type: 2}
     - target: {fileID: 3734889047514197918, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: gridParentChapter1
       value: 
@@ -352,6 +360,10 @@ PrefabInstance:
       propertyPath: gridParentChapter2
       value: 
       objectReference: {fileID: 533831279}
+    - target: {fileID: 3741459073681000656, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3839085123711332595, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 3
@@ -456,6 +468,10 @@ PrefabInstance:
       propertyPath: 'allTexts.Array.data[4]'
       value: 
       objectReference: {fileID: 330227190}
+    - target: {fileID: 5180442545564022611, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5542343962215181647, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 0.00134
@@ -568,13 +584,17 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 143.5
       objectReference: {fileID: 0}
+    - target: {fileID: 7019304328131771236, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+      propertyPath: page1
+      value: 
+      objectReference: {fileID: 1338268710}
     - target: {fileID: 7287794300392122715, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_Name
       value: GeneralPrefab
       objectReference: {fileID: 0}
     - target: {fileID: 7370383567040595037, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7451102092323850900, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
       propertyPath: m_AnchorMax.y
@@ -1345,6 +1365,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9541d86e2fd84c1d9990edf0852d74ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshPro
+--- !u!1 &1338268710 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3170801100346433081, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+  m_PrefabInstance: {fileID: 186818493}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1367100395 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3734889047514197918, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}
+  m_PrefabInstance: {fileID: 186818493}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a54f4b2ce0cbd44a86e686646682f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::JournalManager
 --- !u!114 &1799775986 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 978379537443837033, guid: 8e665fe5c82c56c47b3199799fdc6fd7, type: 3}

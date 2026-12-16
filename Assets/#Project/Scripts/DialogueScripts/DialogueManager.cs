@@ -2,15 +2,15 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 using System;
-using UnityEditor.XR;
-using System.Runtime.InteropServices;
-using System.Xml.Linq;
-// using Unity.Android.Gradle;
-using System.Runtime.ExceptionServices;
-using UnityEngine.PlayerLoop;
-using JetBrains.Annotations;
-using Unity.VisualScripting;
-using NUnit.Framework.Constraints;
+// using UnityEditor.XR;
+// using System.Runtime.InteropServices;
+// using System.Xml.Linq;
+// // using Unity.Android.Gradle;
+// using System.Runtime.ExceptionServices;
+// using UnityEngine.PlayerLoop;
+// using JetBrains.Annotations;
+// using Unity.VisualScripting;
+// using NUnit.Framework.Constraints;
 
 public class DialogueManager : MonoBehaviour
 {

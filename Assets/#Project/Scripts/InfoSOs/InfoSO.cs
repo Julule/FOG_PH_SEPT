@@ -5,5 +5,6 @@ public class InfoSO : ScriptableObject
 {
     [TextArea(3,5)] public string mainContent;
     public bool seeOnce;
-    public int infoIteration = 0;
+    public bool allreadySeen = false;
+
 }

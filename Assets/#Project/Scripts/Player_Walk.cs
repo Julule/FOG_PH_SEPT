@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Player_Walk : MonoBehaviour
 {
@@ -11,6 +12,14 @@ public class Player_Walk : MonoBehaviour
     void Awake()
     {
         playerMovement = GetComponent<PlayerMovement>();
+        Scene currentScene = SceneManager.GetActiveScene();
+        if (currentScene.name == "Chapter 1")
+        {
+            foreach (var infoSo in Resources.FindObjectsOfTypeAll<InfoSO>())
+            {
+                infoSo.allreadySeen = false;
+            }
+        }
     }
 
     void OnEnable()

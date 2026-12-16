@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections.Generic;
 using UnityEngine.UI;
+using Unity.VisualScripting;
 public class Player_Accusation : MonoBehaviour
 {
     [SerializeField] Transform cardsContainer; // le parent des objets dans le journal
@@ -9,7 +10,14 @@ public class Player_Accusation : MonoBehaviour
     private List<PlayCard> selected = new List<PlayCard>(); // les objets actuellement sélectionnés
     PlayCard[] playCards; // tous les objets du journal
     [SerializeField] AudioSource stateSource;
+    [SerializeField] GameObject winScreen;
+    [SerializeField] GameObject looseScreen;
+    private Player_Journal playerJournal;
 
+    void Awake()
+    {
+        playerJournal = GetComponent<Player_Journal>();
+    }
     void OnEnable()
     {
         playCards = cardsContainer.GetComponentsInChildren<PlayCard>(true);
@@ -27,7 +35,7 @@ public class Player_Accusation : MonoBehaviour
         submitButton.onClick.AddListener(Submit); // Préparer un evenement au clic sur le bouton
         RefreshSubmit();
 
-        stateSource.Play();
+        stateSource.Play(); // audio source 
     }
 
     void OnDisable()
@@ -84,8 +92,17 @@ public class Player_Accusation : MonoBehaviour
             submitButton.interactable = false;
         } 
     }
-    void OnWin()  { Debug.Log("Bonne accusation !"); }
-    void OnFail() { Debug.Log("Mauvaise accusation..."); }
+    void OnWin()  { 
+        Debug.Log("Bonne accusation !");
+        playerJournal.enabled = false;
+        winScreen.SetActive(true);
+    }
+    
+    void OnFail() { 
+        Debug.Log("Mauvaise accusation...");
+        playerJournal.enabled = false;
+        looseScreen.SetActive(true);
+    }
 
 
 }

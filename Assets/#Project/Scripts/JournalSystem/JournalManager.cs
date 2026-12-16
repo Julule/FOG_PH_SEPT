@@ -35,7 +35,7 @@ public class JournalManager : MonoBehaviour
 
         Instance = this;
 
-        journalPages.Add(page1Content);
+        journalPages.Add(page1Content); // ajouter les page 1 et 2 à la liste des pages pour chgt de pages
         journalPages.Add(page2Content);
 
         journal = PlayerStateMachine.PlayerStates.Journal;
@@ -61,7 +61,9 @@ public class JournalManager : MonoBehaviour
     }
     public void OpenJournal(GameObject targetPage) // méthode propre au manager, le state en comporte une autre.
     {
+        Debug.LogError("clic reçu");
         stateMachine.SwitchState(journal);
+
         foreach (GameObject page in journalPages)
         {
             if (page == targetPage){

@@ -13,7 +13,7 @@ public class InfoBulleEvent : MonoBehaviour
 
     public void ShowInfo(InfoSO infoText)
     {
-        if (infoText.infoIteration == 0)
+        if (infoText.allreadySeen == false)
         {
             textBox = gameObject.GetComponentInChildren<TMP_Text>();
             textBox.text = infoText.mainContent;
@@ -21,7 +21,7 @@ public class InfoBulleEvent : MonoBehaviour
         }
         if (infoText.seeOnce == true)
         {
-            infoText.infoIteration++;
+            infoText.allreadySeen = true;
         }
 
     }

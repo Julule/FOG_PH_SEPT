@@ -17,4 +17,4 @@ MonoBehaviour:
     s\xE9lectionne 3 cartes, et valide avec \"j'assume\". En page suivante se trouvent
     les infos r\xE9colt\xE9es lors des dialogues. "
   seeOnce: 1
-  infoIteration: 3
+  allreadySeen: 1

@@ -7,22 +7,26 @@ public class Player_Journal : Player_Talk
 {
     [SerializeField] private GameObject journalCanvas;
     [SerializeField] private GameObject page1;
-    // [SerializeField] private AudioSource stateJournalSource;
+
 
 
     void OnEnable()
     {
-        Freeze();
+        // Freeze();
+        // Debug.LogError("journal satte enabled, après freeze)");
+
+        Debug.LogError("1 - avant Freeze");
+        try { Freeze(); }
+        catch (System.Exception e) { Debug.LogError(e.ToString()); }
+        Debug.LogError("2 - après Freeze");
+
         journalCanvas.gameObject.SetActive(true);
         openJournalButton.gameObject.SetActive(false);
-        // JournalManager.Instance.OpenJournal(page1);
-        // stateJournalSource.Play();
         stateSource.Play();
     }
 
     void OnDisable()
     {
-        //stateJournalSource.Stop();
         stateSource.Stop();
     }
 
