@@ -13,9 +13,17 @@ public class InfoBulleEvent : MonoBehaviour
 
     public void ShowInfo(InfoSO infoText)
     {
-        textBox = gameObject.GetComponentInChildren<TMP_Text>();
-        textBox.text = infoText.mainContent;
-        gameObject.SetActive(true);
+        if (infoText.infoIteration == 0)
+        {
+            textBox = gameObject.GetComponentInChildren<TMP_Text>();
+            textBox.text = infoText.mainContent;
+            gameObject.SetActive(true);
+        }
+        if (infoText.seeOnce == true)
+        {
+            infoText.infoIteration++;
+        }
+
     }
 
     public void TriggerTransition(string sceneName)
